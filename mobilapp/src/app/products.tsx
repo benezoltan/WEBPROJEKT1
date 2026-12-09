@@ -54,24 +54,26 @@ export default function ProductsScreen() {
               borderBottomColor: isDark ? '#ffffff' : '#000000',
             }}
           >
-            <Text style={{ color: isDark ? '#ffffff' : '#000000' }}>
+            <Text style={{ color: isDark ? '#ffffff' : '#000000', 
+                           fontSize: 18,fontWeight: '700', marginBottom: 4, }}>
               {item.title}
             </Text>
             <Text style={{ color: isDark ? '#ffffff' : '#000000' }}>
               {item.description}
             </Text>
-            <Text style={{ color: isDark ? '#ffffff' : '#000000' }}>
-              Ár: ${item.price}
-            </Text>
             <Image
               source={{ uri: item.thumbnail }}
-              style={{ width: 100, height: 100 }}
+              style={{ width: 250, height: 250 }}
             />
+            <Text style={{ color: isDark ? '#ffffff' : '#000000' }}>
+              Ár: ${item.price}
+            </Text>            
           </View>
         )}
       />
     </View>
   </SafeAreaView>
+  );
 }
 
 const styles = StyleSheet.create({
