@@ -18,6 +18,7 @@ import multer from 'multer';
 import indexRouter from './routes/index.js';
 import usersRouter from './routes/users.js';
 import termekekRouter from './routes/termekek.js';
+import photoRouter from './routes/photoRoutes.js';
 
 var app = express();
 
@@ -37,5 +38,5 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
 app.use('/termekek', termekekRouter);
-
+app.use('/api/photos', photoRouter);
 export default app;
