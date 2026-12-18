@@ -12,7 +12,7 @@ export default function AppTabs() {
       backgroundColor={colors.background}
       indicatorColor={colors.backgroundElement}
       labelStyle={{ selected: { color: colors.text } }}
-      >
+    >
 
       <NativeTabs.Trigger name="index">
         <NativeTabs.Trigger.Label>Home</NativeTabs.Trigger.Label>
@@ -42,7 +42,7 @@ export default function AppTabs() {
         />
       </NativeTabs.Trigger>
 
-          <NativeTabs.Trigger name="imagegallery">
+      <NativeTabs.Trigger name="imagegallery">
         <NativeTabs.Trigger.Label>Gallery</NativeTabs.Trigger.Label>
         <NativeTabs.Trigger.Icon
           sf={{ default: 'photo', selected: 'photo.fill' }}
@@ -55,6 +55,14 @@ export default function AppTabs() {
         <NativeTabs.Trigger.Icon
           sf={{ default: 'info.circle', selected: 'info.circle.fill' }}
           md="info"
+        />
+      </NativeTabs.Trigger>
+
+      <NativeTabs.Trigger name="photo">
+        <NativeTabs.Trigger.Label>Photo</NativeTabs.Trigger.Label>
+        <NativeTabs.Trigger.Icon
+          sf={{ default: 'camera', selected: 'camera.fill' }}
+          md="photo"
         />
       </NativeTabs.Trigger>
     </NativeTabs>
